@@ -1,0 +1,28 @@
+# Server
+server.port=5000
+
+# MongoDB - Replace with your MongoDB Atlas URI
+spring.data.mongodb.uri=mongodb+srv://<USERNAME>:<PASSWORD>@cluster0.xxxxx.mongodb.net/event_ticket_booking?retryWrites=true&w=majority
+
+# JWT - Replace with your own secret key
+app.jwt.secret=your_jwt_secret_key_here
+app.jwt.expiration=604800000
+
+# Mail (Gmail) - Replace with your Gmail and App Password
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=your_email@gmail.com
+spring.mail.password=your_gmail_app_password
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+spring.mail.properties.mail.smtp.starttls.required=true
+spring.mail.properties.mail.smtp.connectiontimeout=5000
+spring.mail.properties.mail.smtp.timeout=5000
+spring.mail.properties.mail.smtp.writetimeout=5000
+
+# CORS
+app.cors.allowed-origins=http://localhost:3000
+
+# Logging
+logging.level.com.eventhub=DEBUG
+logging.level.org.springframework.security=WARN
